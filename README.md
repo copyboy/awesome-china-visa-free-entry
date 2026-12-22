@@ -31,6 +31,7 @@ Policies change often — always double-check with official sources (or your air
 - [240-Hour Visa-Free Transit Checker](https://chinaneighbor.com/tools/144-visa-checker/) - Check eligibility by nationality × port × itinerary (2026 policy)
 - [eSIM Data Calculator](https://chinaneighbor.com/tools/esim-data-calculator/) - Estimate how much China travel data you actually need
 - [eSIMDB: China](https://esimdb.com/china) - Compare China eSIM plans across 200+ providers
+- [China Verified Visa Checker](https://chinaverified.org/tools/visa-checker/) - Check by passport whether 30-day visa-free entry, a mutual visa exemption or 240-hour transit applies, with links to official sources
 
 ## 📕 Country Entry Guides
 

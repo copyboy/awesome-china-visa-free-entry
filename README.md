@@ -39,6 +39,7 @@ Policies change often — always double-check with official sources (or your air
 
 ## 🛬 Arrival Essentials
 
+- [Guangzhou Visa-Free Entry Guide](https://travel.guangdonglocal.com/guangzhou/visa-free-entry/) - The ways into China for a Guangzhou trip: 30-day unilateral waiver, 240-hour transit, 24-hour airport transit and the L visa, plus what immigration and hotels ask for on arrival
 - [China Arrival Card](https://chinaneighbor.com/china-arrival-card/) - What it is and how to fill it in (2026)
 - [China Visa Fees](https://chinaneighbor.com/china-visa-fees/) - Current visa and related fees
 - [Regional Visa-Free Entry](https://chinaneighbor.com/china-regional-visa-free/) - Hainan, Guangdong and other regional policies
